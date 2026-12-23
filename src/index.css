@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-navy: #061B3A;
+    --color-royal: #102C55;
+    --color-gold: #D9AA32;
+    --color-gold-light: #E8C563;
+    --color-bg: #FFFFFF;
+    --color-bg-light: #F5F7FA;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    color: #061B3A;
+    background-color: #FFFFFF;
+  }
+}
+
+.font-serif-luxury {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.font-urdu {
+  font-family: 'Noto Nastaliq Urdu', 'Noto Naskh Arabic', serif;
+  line-height: 2.25;
+}
+
+/* Subtle luxury gold hairline gradient */
+.gold-divider {
+  height: 1px;
+  background: linear-gradient(90deg, transparent 0%, #D9AA32 50%, transparent 100%);
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F5F7FA;
+}
+::-webkit-scrollbar-thumb {
+  background: #102C55;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #D9AA32;
+}
