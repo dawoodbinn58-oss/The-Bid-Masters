@@ -1,5 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
+import { motion } from 'framer-motion';
 import { MapPin, Phone, Mail, Globe2, ArrowUpRight } from 'lucide-react';
 import { BrandLogo } from './BrandLogo';
 
@@ -12,7 +13,13 @@ export const Footer: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-10">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-white/10">
           {/* Brand Column + Dedicated Logo Placement */}
-          <div className="lg:col-span-4 space-y-5">
+          <motion.div
+            className="lg:col-span-4 space-y-5"
+            initial={{ opacity: 0, y: 14 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.15 }}
+            transition={{ duration: 0.45 }}
+          >
             <Link to="/" className="inline-block">
               <BrandLogo variant="footer" />
             </Link>
@@ -25,10 +32,16 @@ export const Footer: React.FC = () => {
             <p className="text-sm text-white/75 leading-relaxed">
               Premier real estate advisory headquartered in Lahore, Pakistan—delivering trusted residential, commercial, and investment solutions across Pakistan and for Overseas Pakistanis worldwide.
             </p>
-          </div>
+          </motion.div>
 
           {/* Navigation Column */}
-          <div className="lg:col-span-2 space-y-4">
+          <motion.div
+            className="lg:col-span-2 space-y-4"
+            initial={{ opacity: 0, y: 14 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.15 }}
+            transition={{ duration: 0.45, delay: 0.08 }}
+          >
             <h3 className="text-xs font-bold uppercase tracking-[0.18em] text-[#D9AA32]">
               Navigation
             </h3>
@@ -53,10 +66,16 @@ export const Footer: React.FC = () => {
                 </li>
               ))}
             </ul>
-          </div>
+          </motion.div>
 
           {/* Prime Markets Column */}
-          <div className="lg:col-span-3 space-y-4">
+          <motion.div
+            className="lg:col-span-3 space-y-4"
+            initial={{ opacity: 0, y: 14 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.15 }}
+            transition={{ duration: 0.45, delay: 0.16 }}
+          >
             <h3 className="text-xs font-bold uppercase tracking-[0.18em] text-[#D9AA32]">
               Prime Focus Areas
             </h3>
@@ -66,10 +85,16 @@ export const Footer: React.FC = () => {
               <li>CBD Punjab &amp; Main Boulevard</li>
               <li>Bahria Town &amp; Lake City Lahore</li>
             </ul>
-          </div>
+          </motion.div>
 
           {/* Contact & Lahore Office Column */}
-          <div className="lg:col-span-3 space-y-4">
+          <motion.div
+            className="lg:col-span-3 space-y-4"
+            initial={{ opacity: 0, y: 14 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.15 }}
+            transition={{ duration: 0.45, delay: 0.24 }}
+          >
             <h3 className="text-xs font-bold uppercase tracking-[0.18em] text-[#D9AA32]">
               Lahore Headquarters
             </h3>
@@ -105,7 +130,7 @@ export const Footer: React.FC = () => {
               <span>Schedule Private Advisory</span>
               <ArrowUpRight className="w-4 h-4" />
             </Link>
-          </div>
+          </motion.div>
         </div>
 
         <div className="pt-7 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/60">

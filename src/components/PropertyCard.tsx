@@ -20,6 +20,8 @@ export const PropertyCard: React.FC<PropertyCardProps> = ({
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: '-40px' }}
       transition={{ duration: 0.45, delay: Math.min(index * 0.08, 0.32) }}
+      whileHover={{ y: -5 }}
+      whileTap={{ scale: 0.99 }}
       onClick={() => onSelect(property)}
       className="group cursor-pointer rounded-xl overflow-hidden bg-white border border-[#061B3A]/10 shadow-[0_10px_30px_rgba(6,27,58,0.05)] hover:shadow-[0_20px_50px_rgba(6,27,58,0.12)] hover:border-[#D9AA32]/60 transition-all duration-300 flex flex-col"
     >

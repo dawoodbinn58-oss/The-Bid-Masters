@@ -19,10 +19,13 @@ export const PageHeader: React.FC<PageHeaderProps> = ({
   return (
     <section className="relative bg-[#061B3A] text-white overflow-hidden">
       <div className="absolute inset-0">
-        <img
+        <motion.img
           src={backgroundImage}
           alt={title}
           className="w-full h-full object-cover opacity-30"
+          initial={{ scale: 1.04 }}
+          animate={{ scale: 1 }}
+          transition={{ duration: 1.1, ease: 'easeOut' }}
         />
         <div className="absolute inset-0 bg-gradient-to-r from-[#061B3A] via-[#061B3A]/90 to-[#102C55]/75" />
       </div>
