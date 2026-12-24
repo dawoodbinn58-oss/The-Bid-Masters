@@ -65,8 +65,6 @@ export const Footer: React.FC = () => {
               <li>Gulberg II &amp; III / MM Alam Corridor</li>
               <li>CBD Punjab &amp; Main Boulevard</li>
               <li>Bahria Town &amp; Lake City Lahore</li>
-              <li>Islamabad (F-6, F-7, E-7 &amp; DHA)</li>
-              <li>Overseas Remote Portfolio Desk</li>
             </ul>
           </div>
 
@@ -89,10 +87,10 @@ export const Footer: React.FC = () => {
               <li className="flex items-center gap-2.5">
                 <Mail className="w-4 h-4 text-[#D9AA32] shrink-0" />
                 <a
-                  href="mailto:advisory@thebidmasters.pk"
+                  href="mailto:info@thebidmasters.com"
                   className="hover:text-[#D9AA32] transition-colors"
                 >
-                  advisory@thebidmasters.pk
+                  info@thebidmasters.com
                 </a>
               </li>
               <li className="flex items-center gap-2.5">

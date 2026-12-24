@@ -14,8 +14,8 @@ export interface Property {
   type: PropertyType;
   location: string;
   city: string;
-  priceLabel: string;
-  priceNumericPkr: number; // in PKR millions for filtering/sorting
+  priceLabel?: string;
+  priceNumericPkr?: number; // in PKR millions for filtering/sorting
   area: string;
   bedrooms?: number;
   bathrooms?: number;

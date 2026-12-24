@@ -69,10 +69,10 @@ export const ContactUsPage: React.FC = () => {
                     <div>
                       <p className="font-semibold text-white">Official Email</p>
                       <a
-                        href="mailto:advisory@thebidmasters.pk"
+                        href="mailto:info@thebidmasters.com"
                         className="text-white/75 hover:text-[#D9AA32]"
                       >
-                        advisory@thebidmasters.pk
+                        info@thebidmasters.com
                       </a>
                     </div>
                   </div>

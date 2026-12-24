@@ -13,7 +13,6 @@ export const BuyPropertyPage: React.FC = () => {
   const [locationFilter, setLocationFilter] = useState(searchParams.get('location') || '');
   const [typeFilter, setTypeFilter] = useState(searchParams.get('type') || '');
   const [onlyOverseas, setOnlyOverseas] = useState(false);
-  const [sortBy, setSortBy] = useState<'featured' | 'price-asc' | 'price-desc'>('featured');
   const [selectedProperty, setSelectedProperty] = useState<Property | null>(null);
 
   const buyListings = useMemo(() => {
@@ -43,14 +42,8 @@ export const BuyPropertyPage: React.FC = () => {
       items = items.filter((p) => p.overseasFriendly);
     }
 
-    if (sortBy === 'price-asc') {
-      items = [...items].sort((a, b) => a.priceNumericPkr - b.priceNumericPkr);
-    } else if (sortBy === 'price-desc') {
-      items = [...items].sort((a, b) => b.priceNumericPkr - a.priceNumericPkr);
-    }
-
     return items;
-  }, [query, locationFilter, typeFilter, onlyOverseas, sortBy]);
+  }, [query, locationFilter, typeFilter, onlyOverseas]);
 
   return (
     <>
@@ -71,7 +64,7 @@ export const BuyPropertyPage: React.FC = () => {
               <span>Refine Portfolio</span>
             </div>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
               <div className="relative lg:col-span-2">
                 <Search className="w-4 h-4 text-[#102C55]/60 absolute left-3.5 top-1/2 -translate-y-1/2" />
                 <input
@@ -109,15 +102,6 @@ export const BuyPropertyPage: React.FC = () => {
                 <option value="Residential Plot">Residential Plot</option>
               </select>
 
-              <select
-                value={sortBy}
-                onChange={(e) => setSortBy(e.target.value as typeof sortBy)}
-                className="px-3.5 py-2.5 rounded-lg bg-[#F5F7FA] border border-[#061B3A]/10 text-sm font-medium focus:outline-none focus:border-[#D9AA32]"
-              >
-                <option value="featured">Sort: Curated Order</option>
-                <option value="price-asc">Price: Low to High</option>
-                <option value="price-desc">Price: High to Low</option>
-              </select>
             </div>
 
             <div className="flex flex-wrap items-center justify-between gap-3 pt-2 border-t border-[#061B3A]/10">

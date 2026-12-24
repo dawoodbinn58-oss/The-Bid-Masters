@@ -73,13 +73,19 @@ export const PropertyModal: React.FC<PropertyModalProps> = ({ property, onClose 
               </div>
 
               <div className="p-6 space-y-5">
-                <div className="flex flex-wrap items-center justify-between gap-4 pb-4 border-b border-[#061B3A]/10">
-                  <div>
-                    <p className="text-xs uppercase tracking-wider text-[#102C55]/70 font-semibold">
-                      Asking Price
-                    </p>
-                    <p className="text-2xl font-bold text-[#061B3A]">{property.priceLabel}</p>
-                  </div>
+                <div
+                  className={`flex flex-wrap items-center ${
+                    property.priceLabel ? 'justify-between' : 'justify-start'
+                  } gap-4 pb-4 border-b border-[#061B3A]/10`}
+                >
+                  {property.priceLabel && (
+                    <div>
+                      <p className="text-xs uppercase tracking-wider text-[#102C55]/70 font-semibold">
+                        Asking Price
+                      </p>
+                      <p className="text-2xl font-bold text-[#061B3A]">{property.priceLabel}</p>
+                    </div>
+                  )}
                   <div className="flex flex-wrap gap-3 text-xs font-semibold text-[#102C55]">
                     <span className="px-3 py-1.5 rounded-md bg-[#F5F7FA] inline-flex items-center gap-1.5">
                       <Maximize2 className="w-3.5 h-3.5 text-[#D9AA32]" />

@@ -55,7 +55,9 @@ export const PropertyCard: React.FC<PropertyCardProps> = ({
             <p className="text-[11px] uppercase tracking-[0.15em] text-[#D9AA32] font-semibold">
               {property.category === 'buy' ? 'For Sale' : 'For Lease'}
             </p>
-            <p className="text-xl font-bold tracking-tight">{property.priceLabel}</p>
+            {property.priceLabel && (
+              <p className="text-xl font-bold tracking-tight">{property.priceLabel}</p>
+            )}
           </div>
         </div>
       </div>
